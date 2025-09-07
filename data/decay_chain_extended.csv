@@ -1,0 +1,21 @@
+Parent Isotope,Daughter Isotope,Half-life (s),Decay Mode,Branching Ratio,Decay Constant (1/s)
+U-238,Th-234,4.468e+17,Alpha,1,1.551e-18
+Th-234,Pa-234m,24.10,Beta-,0.999,0.02878
+Th-234,Pa-234,24.10,Beta-,0.001,0.02878
+Pa-234m,U-234,1.17,Beta-,1,0.592
+Pa-234,U-234,6.70,Beta-,1,0.1034
+U-234,Th-230,7.75e+12,Alpha,1,8.94e-14
+Th-230,Ra-226,2.38e+12,Alpha,1,2.91e-13
+Ra-226,Rn-222,5.05e+10,Alpha,1,1.37e-11
+Rn-222,Po-218,3.30e+05,Alpha,1,2.10e-06
+Po-218,Pb-214,1.86e-01,Alpha,0.9998,3.726
+Po-218,At-218,1.86e-01,Alpha,0.0002,3.726
+Pb-214,Bi-214,1.61e+03,Beta-,1,4.31e-04
+Bi-214,Po-214,1.19e+03,Beta-,0.9998,5.81e-04
+Bi-214,Tl-210,1.19e+03,Beta-,0.0002,5.81e-04
+Po-214,Pb-210,1.64e-04,Alpha,1,4226.5
+Pb-210,Bi-210,7.04e+08,Beta-,1,9.85e-10
+Bi-210,Po-210,4.33e+05,Beta-,1,1.60e-06
+Bi-210,Tl-206,4.33e+05,Beta-,0.000001,1.60e-06
+Po-210,Pb-206,1.19e+07,Alpha,1,5.81e-08
+Pb-206,Stable,Inf,Stable,1,0

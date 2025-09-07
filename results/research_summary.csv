@@ -1,0 +1,11 @@
+Metric,Value
+Analysis Date,2025-09-05 13:31:33
+Total Isotopes Analyzed,1
+Average Half-Life Error,0.44%
+Best Prediction,U-238 (0.44% error)
+Worst Prediction,U-238 (0.44% error)
+Optimal Number of Atoms,"10,000.0"
+Optimal Time Step,1.0e+15 s
+Minimum Achievable Error,0.18%
+Method Comparison Available,3 isotopes compared
+Uncertainty Analysis,20 isotopes analyzed

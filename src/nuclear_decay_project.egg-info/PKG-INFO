@@ -1,0 +1,29 @@
+Metadata-Version: 2.4
+Name: nuclear_decay_project
+Version: 0.1.0
+Summary: A package for nuclear decay simulation and machine learning
+Author: Your Name
+Author-email: your.email@example.com
+Keywords: nuclear physics,decay chain,monte carlo,machine learning
+Classifier: Development Status :: 3 - Alpha
+Classifier: Intended Audience :: Science/Research
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.7
+Classifier: Programming Language :: Python :: 3.8
+Classifier: Programming Language :: Python :: 3.9
+Classifier: Topic :: Scientific/Engineering :: Physics
+Requires-Python: >=3.7
+Requires-Dist: numpy>=1.19.0
+Requires-Dist: scipy>=1.5.0
+Requires-Dist: pandas>=1.0.0
+Requires-Dist: matplotlib>=3.3.0
+Requires-Dist: scikit-learn>=0.24.0
+Requires-Dist: tensorflow>=2.4.0
+Dynamic: author
+Dynamic: author-email
+Dynamic: classifier
+Dynamic: keywords
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
